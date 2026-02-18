@@ -1,12 +1,12 @@
-🏏 IPL Data Analysis (2008–2024)
+# 🏏 IPL Data Analysis (2008–2024)
 
-📌 Project Overview
+## 📌 Project Overview
 
 This project performs exploratory data analysis on IPL match and ball-by-ball datasets covering seasons from 2008 to 2024. The notebook focuses on data cleaning, preprocessing, dataset merging, and statistical visual analysis of matches, teams, and scoring trends.
 
 The analysis is purely descriptive and visualization-driven — no predictive modeling is performed.
 
-🎯 Objectives
+## 🎯 Objectives
 
 Clean and standardize IPL match and delivery datasets
 
@@ -18,7 +18,7 @@ Generate season-wise, team-wise, and performance-based summaries
 
 Create visualizations to understand trends and distributions
 
-📂 Datasets Used
+## 📂 Datasets Used
 
 Two CSV datasets are used:
 
@@ -28,7 +28,7 @@ deliveries.csv — ball-by-ball delivery data (runs, wickets, batsman, bowler, e
 
 These datasets are loaded separately and later merged using match identifiers.
 
-🛠 Tools & Libraries
+## 🛠 Tools & Libraries
 
 Python
 
@@ -40,9 +40,9 @@ matplotlib
 
 seaborn
 
-🔧 Data Preparation Steps:
+## 🔧 Data Preparation Steps:
 
-Matches Dataset:
+### Matches Dataset:
 
     Loaded match dataset and inspected structure
 
@@ -68,7 +68,7 @@ Matches Dataset:
 
     Standardized team names
 
-Deliveries Dataset:
+### Deliveries Dataset:
 
     Checked missing values
 
@@ -80,7 +80,7 @@ Deliveries Dataset:
 
     Standardized team names
 
-🔗 Dataset Merging
+## 🔗 Dataset Merging
 
 Renamed id column in matches dataset to match_id
 
@@ -100,11 +100,11 @@ Checked for duplicate rows
 
 Verified whether any matches were missing after merge
 
-📊 Analysis Performed
+## 📊 Analysis Performed
 
 The notebook includes grouped aggregations and visualizations for:
 
-Season-Based Analysis:
+### Season-Based Analysis:
 
     Matches played per season
 
@@ -112,7 +112,7 @@ Season-Based Analysis:
 
     Season-wise scoring trend visualization
 
-Team-Based Analysis:
+### Team-Based Analysis:
 
     Total matches played by each team
 
@@ -120,7 +120,7 @@ Team-Based Analysis:
 
     Team comparison charts
 
-General Dataset Exploration:
+### General Dataset Exploration:
 
     Column inspection
 
@@ -128,7 +128,7 @@ General Dataset Exploration:
 
     Distribution-style visualizations using bar and line charts
 
-📈 Visualizations
+## 📈 Visualizations
 
 The project uses:
 
@@ -148,7 +148,7 @@ Win counts
 
 Run totals
 
-▶️ How to Run
+## ▶️ How to Run
 
 Clone the repository
 
@@ -160,7 +160,7 @@ Open ipl_analysis.ipynb
 
 Run cells sequentially
 
-📌 Project Scope
+## 📌 Project Scope
 
 This project focuses on exploratory and descriptive analysis only.
 
